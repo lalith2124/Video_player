@@ -1,0 +1,133 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #02041b;
+}
+
+article {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+article aside:first-child {
+  flex: 2;
+  background-color: #000;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}
+
+article aside:last-child {
+  flex: 1;
+  overflow-y: auto;
+  max-height: calc(100vh - 40px);
+  padding-right: 10px;
+}
+
+.video {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  cursor: pointer;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.video:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.video img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.video h1 {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 35 px;
+  color: #000;
+  line-height: 0.5;
+}
+
+
+article aside:last-child::-webkit-scrollbar-thumb {
+  background-color: #633f3fec;
+  border-radius: 3px;
+}
+
+.video-card {
+  display: flex;
+  gap: 8px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.video-card:hover {
+  background: #f1f1f1;
+}
+
+
+.thumbnailcon {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.thumbnailcon img {
+  width: 168px;
+  height: 94px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.videodur {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+/* Video info */
+.videoin {
+  display: flex;
+  flex-direction: column;
+}
+
+.videoin h1 {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+  color: #0f0f0f;
+  line-height: 1.3;
+}
+
+.videoau {
+  font-size: 12px;
+  color: #606060;
+  margin-top: 4px;
+}
+
+.videost {
+  font-size: 12px;
+  color: #606060;
+}
